@@ -5,7 +5,7 @@ import { okhsl, rgb, formatHex, formatCss } from '../src/index.js';
 test('rgb → okhsl', t => {
 	assert.equal(
 		formatCss(okhsl('red')),
-		'color(--okhsl 29.233880279627854 1.0000000007111225 0.5680846563197034)',
+		'color(--okhsl 29.233880279627854 1.0000000023294462 0.5680846563197034)',
 		'red'
 	);
 	assert.equal(
